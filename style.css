@@ -684,8 +684,8 @@ ul   { list-style: none; }
 }
 
 .bento-card h3 {
-    font-size: 0.9rem;
-    font-weight: 600;
+    font-size: 1.1rem;
+    font-weight: 700;
     color: var(--text-1);
     margin-bottom: 14px;
     position: relative;
@@ -696,14 +696,15 @@ ul   { list-style: none; }
 .tag-group {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px;
+    gap: 10px;
     position: relative;
 }
 
 .tag {
-    padding: 4px 11px;
-    font-size: 0.74rem;
+    padding: 6px 13px;
+    font-size: 0.95rem;
     color: var(--text-2);
+    font-weight: 500;
     background: rgba(255, 255, 255, 0.04);
     border: 1px solid var(--border);
     border-radius: 100px;
@@ -777,23 +778,25 @@ ul   { list-style: none; }
 }
 
 .tl-role {
-    font-size: 1.05rem;
-    font-weight: 600;
+    font-size: 1.35rem;
+    font-weight: 700;
     color: var(--text-1);
     margin-bottom: 4px;
+    letter-spacing: -0.01em;
 }
 
 .tl-org {
-    font-size: 0.875rem;
-    color: var(--violet);
-    font-weight: 500;
+    font-size: 1.1rem;
+    color: var(--accent);
+    font-weight: 600;
 }
 
 .tl-date {
-    font-size: 0.78rem;
-    color: var(--text-3);
+    font-size: 0.95rem;
+    color: var(--text-2);
+    font-weight: 500;
     white-space: nowrap;
-    padding: 4px 12px;
+    padding: 6px 14px;
     background: rgba(255, 255, 255, 0.04);
     border: 1px solid var(--border);
     border-radius: 100px;
@@ -803,14 +806,15 @@ ul   { list-style: none; }
 .tl-bullets {
     display: flex;
     flex-direction: column;
-    gap: 9px;
+    gap: 10px;
 }
 
 .tl-bullets li {
-    font-size: 0.88rem;
+    font-size: 1.05rem;
     color: var(--text-2);
-    line-height: 1.65;
-    padding-left: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    padding-left: 18px;
     position: relative;
 }
 
@@ -818,9 +822,9 @@ ul   { list-style: none; }
     content: '▸';
     position: absolute;
     left: 0;
-    top: 3px;
-    color: var(--cyan);
-    font-size: 0.65rem;
+    top: 4px;
+    color: var(--accent);
+    font-size: 0.75rem;
     line-height: 1.7;
 }
 
@@ -855,7 +859,7 @@ ul   { list-style: none; }
 }
 
 .project-card:hover {
-    border-color: rgba(139, 92, 246, 0.3);
+    border-color: var(--accent-dim);
     transform: translateY(-5px);
     background: rgba(255, 255, 255, 0.04);
 }
@@ -874,10 +878,10 @@ ul   { list-style: none; }
     display: flex;
     align-items: center;
     justify-content: center;
-    background: rgba(139, 92, 246, 0.1);
-    border: 1px solid rgba(139, 92, 246, 0.2);
+    background: var(--accent-dim);
+    border: 1px solid var(--accent-glow);
     border-radius: var(--radius-sm);
-    color: var(--violet);
+    color: var(--accent);
 }
 
 .project-arrow {
@@ -892,27 +896,29 @@ ul   { list-style: none; }
 }
 
 .project-name {
-    font-size: 1rem;
-    font-weight: 600;
+    font-size: 1.25rem;
+    font-weight: 700;
     color: var(--text-1);
     margin-bottom: 10px;
+    letter-spacing: -0.01em;
 }
 
 .project-desc {
-    font-size: 0.86rem;
+    font-size: 1.0rem;
     color: var(--text-2);
-    line-height: 1.65;
+    font-weight: 400;
+    line-height: 1.6;
     margin-bottom: 20px;
 }
 
 .project-tech {
     display: inline-block;
-    padding: 4px 11px;
-    font-size: 0.74rem;
+    padding: 6px 13px;
+    font-size: 0.95rem;
     font-weight: 500;
-    color: var(--cyan);
-    background: rgba(34, 211, 238, 0.08);
-    border: 1px solid rgba(34, 211, 238, 0.16);
+    color: var(--accent);
+    background: var(--accent-dim);
+    border: 1px solid var(--accent-glow);
     border-radius: 100px;
 }
 
@@ -955,17 +961,19 @@ ul   { list-style: none; }
 }
 
 .edu-card h3 {
-    font-size: 0.98rem;
-    font-weight: 600;
+    font-size: 1.25rem;
+    font-weight: 700;
     color: var(--text-1);
     margin-bottom: 6px;
     line-height: 1.4;
+    letter-spacing: -0.01em;
 }
 
 .edu-school {
-    font-size: 0.84rem;
-    color: var(--text-3);
-    line-height: 1.4;
+    font-size: 1.0rem;
+    color: var(--text-2);
+    font-weight: 600;
+    line-height: 1.5;
 }
 
 /* Light mode adjustments */
