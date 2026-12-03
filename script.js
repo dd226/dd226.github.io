@@ -5,6 +5,59 @@
 (function () {
     'use strict';
 
+    /* ─── DARK MODE TOGGLE ───────────────────────────────────── */
+    const THEME_KEY = 'dd_theme';
+
+    function getCurrentTheme() {
+        const stored = localStorage.getItem(THEME_KEY);
+        if (stored) return stored;
+        return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+
+    function applyTheme(theme) {
+        if (theme === 'light' || theme === 'dark') {
+            document.documentElement.setAttribute('data-theme', theme);
+        } else {
+            document.documentElement.removeAttribute('data-theme');
+        }
+    }
+
+    function toggleTheme() {
+        const html = document.documentElement;
+        html.setAttribute('data-theme-switching', '');
+
+        const stored = localStorage.getItem(THEME_KEY);
+        let next;
+        if (stored === 'light') {
+            next = 'dark';
+        } else if (stored === 'dark') {
+            next = null;
+        } else {
+            next = getCurrentTheme() === 'dark' ? 'light' : 'dark';
+        }
+
+        if (next === null) {
+            localStorage.removeItem(THEME_KEY);
+            applyTheme(getCurrentTheme());
+        } else {
+            localStorage.setItem(THEME_KEY, next);
+            applyTheme(next);
+        }
+
+        requestAnimationFrame(() => {
+            html.removeAttribute('data-theme-switching');
+        });
+    }
+
+    document.addEventListener('click', (e) => {
+        if (e.target.closest('[id="themeToggle"]')) {
+            e.preventDefault();
+            toggleTheme();
+        }
+    });
+
+    applyTheme(getCurrentTheme());
+
     /* ─── SCROLL PROGRESS BAR ──────────────────────────────── */
     const progressBar = document.getElementById('scrollProgress');
 
