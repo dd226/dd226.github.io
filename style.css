@@ -935,7 +935,7 @@ ul   { list-style: none; }
 }
 
 .edu-card:hover {
-    border-color: rgba(139, 92, 246, 0.25);
+    border-color: var(--accent-dim);
     transform: translateY(-2px);
 }
 
@@ -945,13 +945,13 @@ ul   { list-style: none; }
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg, var(--violet), #6d28d9);
+    background: var(--accent);
     border-radius: var(--radius);
     font-family: 'Outfit', sans-serif;
     font-weight: 800;
     font-size: 0.85rem;
     color: #fff;
-    box-shadow: 0 4px 20px rgba(139, 92, 246, 0.3);
+    box-shadow: 0 2px 8px var(--accent-glow);
 }
 
 .edu-card h3 {
@@ -966,6 +966,11 @@ ul   { list-style: none; }
     font-size: 0.84rem;
     color: var(--text-3);
     line-height: 1.4;
+}
+
+/* Light mode adjustments */
+:root[data-theme="light"] .edu-badge {
+    box-shadow: 0 1px 4px var(--accent-dim);
 }
 
 /* ─── FOOTER ─────────────────────────────────────────────── */
